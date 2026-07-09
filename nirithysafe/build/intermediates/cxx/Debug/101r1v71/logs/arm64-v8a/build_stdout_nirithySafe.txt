@@ -1,0 +1,4 @@
+ninja: Entering directory `E:\Flutter\MyApplication2\nirithysafe\.cxx\Debug\101r1v71\arm64-v8a'
+[1/2] Building CXX object CMakeFiles/nirithySafe.dir/proc_scanner.cpp.o
+[obf] run.registerOptimizerLastEPCallback
+[2/2] Linking CXX shared library E:\Flutter\MyApplication2\nirithysafe\build\intermediates\cxx\Debug\101r1v71\obj\arm64-v8a\libnirithySafe.so

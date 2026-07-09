@@ -1,0 +1,2 @@
+ninja: Entering directory `E:\Flutter\MyApplication2\nirithysafe\.cxx\Debug\54d2a2a4\arm64-v8a'
+ninja: no work to do.

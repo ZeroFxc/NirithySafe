@@ -1,0 +1,17 @@
+[
+{
+  "message": "Start JSON generation. Platform version: 26 min SDK version: arm64-v8a",
+  "file": "E:\\Flutter\\MyApplication2\\nirithysafe\\src\\main\\cpp\\CMakeLists.txt",
+  "tag": "debug|arm64-v8a"
+},
+{
+  "message": "JSON \u0027E:\\Flutter\\MyApplication2\\nirithysafe\\.cxx\\Debug\\54d2a2a4\\arm64-v8a\\android_gradle_build.json\u0027 was up-to-date",
+  "file": "E:\\Flutter\\MyApplication2\\nirithysafe\\src\\main\\cpp\\CMakeLists.txt",
+  "tag": "debug|arm64-v8a"
+},
+{
+  "message": "JSON generation completed without problems",
+  "file": "E:\\Flutter\\MyApplication2\\nirithysafe\\src\\main\\cpp\\CMakeLists.txt",
+  "tag": "debug|arm64-v8a"
+}
+]

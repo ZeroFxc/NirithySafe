@@ -1,0 +1,9 @@
+com.nirithysafe.core.nirithysafe-pngs-0 E:\Flutter\MyApplication2\nirithysafe\build\generated\res\pngs\debug
+com.nirithysafe.core.nirithysafe-updated_navigation_xml-1 E:\Flutter\MyApplication2\nirithysafe\build\generated\updated_navigation_xml\debug
+com.nirithysafe.core.nirithysafe-mergeDebugResources-2 E:\Flutter\MyApplication2\nirithysafe\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.nirithysafe.core.nirithysafe-mergeDebugResources-3 E:\Flutter\MyApplication2\nirithysafe\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.nirithysafe.core.nirithysafe-debug-4 E:\Flutter\MyApplication2\nirithysafe\build\intermediates\merged_res\debug\mergeDebugResources
+com.nirithysafe.core.nirithysafe-debug-5 E:\Flutter\MyApplication2\nirithysafe\build\intermediates\packaged_res\debug\packageDebugResources
+com.nirithysafe.core.nirithysafe-debug-6 E:\Flutter\MyApplication2\nirithysafe\src\debug\res
+com.nirithysafe.core.nirithysafe-main-7 E:\Flutter\MyApplication2\nirithysafe\src\main\res
+gradleHome-0 C:\Users\ruilo\.gradle
